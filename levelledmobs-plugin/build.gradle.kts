@@ -50,7 +50,7 @@ repositories {
     maven("https://repo.essentialsx.net/releases/")
     maven("https://repo.extendedclip.com/content/repositories/placeholderapi/")
     maven("https://oss.sonatype.org/content/groups/public/")
-    maven("https://repo.codemc.org/repository/maven-public")
+    maven("https://repo.codemc.io/repository/maven-public")
     maven("https://maven.enginehub.org/repo/")
     maven("https://repo1.maven.org/maven2/")
     maven("https://redempt.dev")
